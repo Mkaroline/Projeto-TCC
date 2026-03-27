@@ -1,0 +1,115 @@
+.menu-container {                
+  width: 270px;
+  background-color: #d8ecff;
+  min-height: 100vh;
+  padding-top: 10px;
+  border-right: 1px solid #c6def5;
+  font-family: "Inter", sans-serif;
+  background: #d8ecff;       
+  height:100vh;        
+  padding-top: 1;
+  display: flex;
+  flex-direction: column;
+  padding-left: 25px;
+  padding-right: 25px;
+}
+ 
+body {
+  background-color: #d8ecff; 
+  margin: 0;
+  padding: 0;
+}
+
+.menu {
+  margin-top: 2px;
+}
+
+.menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 22px;
+  margin-bottom: 10px;
+  font-size: 20px;
+  font-weight: 500;
+  color: #2e3a48;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.menu ul li {
+  padding: 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: background 0.2s;
+}
+
+.menu ul li:hover {
+  background-color: #cde7ff; 
+}
+
+a {
+  text-decoration: none;
+  color: inherit;     
+}
+
+
+.menu li svg {
+  font-size: 20px;
+  opacity: 0.85;
+}
+
+.menu li:hover {
+  background: rgba(255, 255, 255, 0.6);
+  transform: translateX(4px);
+}
+
+.menu li:active {
+  transform: translateX(2px);
+}
+
+.menu-header {
+  width: 70px;  
+  height: auto;
+  display: block;
+  margin: 0 auto 20px auto; 
+}
+
+.botoes-container {
+  display: flex;
+  gap: 15px; 
+  margin-top: 40px;
+  justify-content: center;
+  margin-top:500px;
+}
+
+.btn-limpar {
+  background-color: #fff;
+  color: #000;
+  border: 1px solid #ccc;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-aplicar {
+  background-color: #0066ff;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+
+}
+
+
+
